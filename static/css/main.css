@@ -278,6 +278,18 @@ a {
   margin: 0 0 20px;
 }
 
+/* Inside a post, --- is a pause, not a boundary: three centered dots.
+   The plain line above stays for the <hr> between posts. */
+.wall-wrapper .wall-post hr {
+  background: none;
+  height: auto;
+  text-align: center;
+}
+
+.wall-wrapper .wall-post hr::before {
+  content: "· · ·";
+}
+
 /* Wider than Evan's 270px sidebar so "my inner monologue" sets on one line.
    Sidebar 300 + 100 gap + his 630px posts = the 1030px wrapper. */
 .wall-wrapper header {
